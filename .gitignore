@@ -1,0 +1,8 @@
+/timezone-handoff
+/timezone-handoff.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/

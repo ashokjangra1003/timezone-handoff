@@ -1,0 +1,15 @@
+{
+  "date": "2026-01-12",
+  "teams": [
+    {
+      "zone": "Asia/Bangkok",
+      "start": 9,
+      "end": 17
+    },
+    {
+      "zone": "Europe/Berlin",
+      "start": 9,
+      "end": 17
+    }
+  ]
+}
